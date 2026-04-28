@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta);
+}
+
+@keyframes dp-ping {
+  75%, 100% { transform: scale(2); opacity: 0; }
+}
+
+@keyframes dp-typing {
+  0%, 60%, 100% { opacity: 0.3; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-2px); }
+}
+
+@keyframes dp-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+::selection {
+  background-color: rgba(34, 211, 238, 0.25);
+  color: #ffffff;
+}
+
+/* Floating score card — shrink on narrow viewports */
+@media (max-width: 1023px) {
+  .hero-float-card {
+    right: 8px !important;
+    bottom: -16px !important;
+    width: 240px !important;
+  }
+}
