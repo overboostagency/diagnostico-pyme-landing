@@ -100,7 +100,7 @@ export function FinalCta({ onStart }: FinalCtaProps) {
             Empezá tu diagnóstico ahora
           </h2>
           <p className="text-[#cbd5e1] text-sm sm:text-base leading-relaxed mt-3 max-w-[480px]">
-            Toma 15 minutos. El reporte es tuyo.
+            Toma 20 minutos. El reporte es tuyo.
           </p>
           <button
             onClick={onStart}

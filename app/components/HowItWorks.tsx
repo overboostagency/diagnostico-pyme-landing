@@ -2,7 +2,7 @@ const steps = [
   {
     n: 1,
     title: "Respondés",
-    body: "Contestás una entrevista conversacional de ~15 minutos, con preguntas que se adaptan a tu industria y tamaño.",
+    body: "Contestás una entrevista conversacional de ~20 minutos, con preguntas que se adaptan a tu industria y tamaño.",
   },
   {
     n: 2,

@@ -27,7 +27,7 @@ function TypingDot({ delay }: { delay: number }) {
   );
 }
 
-const trustItems = ["Sin tarjeta", "Reporte descargable", "Datos privados"];
+const trustItems = ["Reporte descargable", "Datos privados"];
 
 const avatars = [
   { initials: "MC", bg: "#0e7490" },
@@ -123,7 +123,7 @@ export function Hero({ onStart }: HeroProps) {
                 color: "transparent",
               }}
             >
-              En 15 minutos.
+              En 20 minutos.
             </span>
           </h1>
 
@@ -150,7 +150,7 @@ export function Hero({ onStart }: HeroProps) {
                   "0 8px 24px -8px rgba(6,182,212,0.6), 0 1px 2px rgba(0,0,0,0.2)",
               }}
             >
-              Iniciar diagnóstico gratis
+              Iniciar diagnóstico
               <ChevronRight className="w-4 h-4" />
             </button>
             <button
@@ -199,7 +199,7 @@ export function Hero({ onStart }: HeroProps) {
                 <span className="text-slate-100 ml-1">4.9/5</span>
               </div>
               <div className="text-[#94a3b8] text-xs mt-0.5">
-                + 2.400 pymes ya se diagnosticaron
+                + 200 pymes ya se diagnosticaron
               </div>
             </div>
           </div>

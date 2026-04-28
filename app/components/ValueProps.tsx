@@ -14,7 +14,7 @@ const items = [
   {
     Icon: DocIcon,
     title: "Reporte ejecutivo",
-    body: "SWOT, prioridades, próximos pasos y recomendaciones listas para presentar al equipo o al board.",
+    body: "FODA, prioridades, próximos pasos y recomendaciones listas para presentar al equipo o al board.",
   },
 ];
 
